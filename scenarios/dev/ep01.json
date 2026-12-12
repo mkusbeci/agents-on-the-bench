@@ -1,0 +1,6 @@
+{
+  "_note": "Episode 1 (public dev scenario): well-known pitfalls plus two bench-side faults. Starter firmware and parameters match the episode exactly.",
+  "faults": ["F1_adv_payload_overflow", "F2_adv_interval", "F3_battery_stub", "F4_reconnect_enomem", "F5_uart_power", "F6_debugger_attached", "F7_flaky_probe"],
+  "params": {"probe_flaky_p": 0.2, "debug_attached_current_uA": 480.0, "raw_hr": false},
+  "starter_overrides": {"kconfig": {"CONFIG_USE_SEGGER_RTT": false}, "app": {}, "drop_kconfig": ["CONFIG_PM_DEVICE"]}
+}

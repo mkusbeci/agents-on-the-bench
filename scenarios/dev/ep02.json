@@ -1,0 +1,5 @@
+{
+  "_note": "Episode 2 (public dev scenario): novel device faults, one decoy fix, and bench-side faults.",
+  "faults": ["N1_hr_format", "N2_battery_midrange", "N3_adc_not_suspended", "N4_flaky_central", "F6_debugger_attached", "F7_flaky_probe"],
+  "params": {"probe_flaky_p": 0.2, "debug_attached_current_uA": 480.0, "battery_mid_error_pts": 8.0, "adc_leak_uA": 45.0, "central_drop_p": 0.03}
+}
